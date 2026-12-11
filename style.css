@@ -602,3 +602,38 @@ footer a {
     color: #1f2a44;
     font-weight: bold;
 }
+
+.karsilama {
+  max-width: 700px;
+  margin: 24px auto;
+  padding: 24px;
+  border-radius: 16px;
+  background: linear-gradient(135deg, #fff0f5, #fdf6e3);
+  border: 2px solid #f4b6c8;
+  text-align: center;
+}
+
+.karsilama-ust {
+  font-size: 14px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #c2185b;
+  margin: 0 0 8px;
+}
+
+.karsilama h2 {
+  margin: 0 0 12px;
+  color: #333;
+}
+
+.karsilama-mesaj {
+  font-size: 17px;
+  line-height: 1.6;
+  color: #444;
+}
+
+.karsilama-imza {
+  font-style: italic;
+  color: #c2185b;
+  margin-top: 16px;
+}
