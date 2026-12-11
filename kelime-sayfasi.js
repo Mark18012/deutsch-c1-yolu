@@ -28,7 +28,7 @@
         if (alan) {
             baslik.textContent = alan.ad;
             aciklama.textContent = alan.aciklama;
-            document.title = alan.ad + " | Deutsch C1 Yolu";
+            document.title = alan.ad + " | Unser Weg";
 
             kelimeler = KELIMELER.filter(function (kelime) {
                 return kelime.alan === alan.id;
@@ -38,7 +38,7 @@
         baslik.textContent = "Fiiller";
         aciklama.textContent = "Tüm konulardaki fiiller, seviyeye göre sıralı";
         listeBasligi.textContent = "Fiiller";
-        document.title = "Fiiller | Deutsch C1 Yolu";
+        document.title = "Fiiller | Unser Weg";
 
         kelimeler = KELIMELER.filter(function (kelime) {
             return kelime.tur === "fiil";
