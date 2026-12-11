@@ -1,7 +1,7 @@
 // konu.html: adres çubuğundaki ?alan=... ya da ?tur=fiil değerine göre tabloyu doldurur.
 
 (function () {
-    const SEVIYE_SIRASI = { B1: 1, B2: 2, C1: 3 };
+    const SEVIYE_SIRASI = { A1: 1, A2: 2, B1: 3, B2: 4, C1: 5 };
     const TUR_SIRASI = { isim: 1, fiil: 2, sifat: 3 };
 
     const parametreler = new URLSearchParams(location.search);
@@ -122,7 +122,7 @@
         });
     }
 
-    ["Hepsi", "B1", "B2", "C1"].forEach(function (seviye) {
+    ["Hepsi", "A1", "A2", "B1", "B2", "C1"].forEach(function (seviye) {
         const sayi = seviye === "Hepsi"
             ? kelimeler.length
             : kelimeler.filter(function (kelime) { return kelime.seviye === seviye; }).length;

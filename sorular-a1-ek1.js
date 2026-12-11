@@ -1,0 +1,66 @@
+// ===== A1 SORULARI: Ek 1 =====
+// 5 konu, her konuya 10 soru
+
+SORULAR.push(
+
+    // ---------- nicht & kein ----------
+    { seviye: "A1", konu: "a1-negation", konuAdi: "nicht & kein", soru: "Ich habe ___ Zeit.", secenekler: ["keine", "nicht", "kein", "keinen"], dogru: 0, aciklama: "Zeit bir isim ve artikelsiz → kein. die Zeit olduğu için keine." },
+    { seviye: "A1", konu: "a1-negation", konuAdi: "nicht & kein", soru: "Ich bin ___ müde.", secenekler: ["nicht", "kein", "keine", "keinen"], dogru: 0, aciklama: "müde bir sıfat → nicht." },
+    { seviye: "A1", konu: "a1-negation", konuAdi: "nicht & kein", soru: "Das ist ___ Problem.", secenekler: ["kein", "keine", "nicht", "keinen"], dogru: 0, aciklama: "ein Problem → kein Problem (das Problem)." },
+    { seviye: "A1", konu: "a1-negation", konuAdi: "nicht & kein", soru: "Er kommt heute ___.", secenekler: ["nicht", "kein", "keine", "keinen"], dogru: 0, aciklama: "Fiil olumsuz yapılıyor → nicht, cümlenin sonunda." },
+    { seviye: "A1", konu: "a1-negation", konuAdi: "nicht & kein", soru: "Wir haben ___ Kinder.", secenekler: ["keine", "kein", "nicht", "keinen"], dogru: 0, aciklama: "Çoğul isim → keine." },
+    { seviye: "A1", konu: "a1-negation", konuAdi: "nicht & kein", soru: "Das ist ___ gut.", secenekler: ["nicht", "kein", "keine", "keinen"], dogru: 0, aciklama: "gut bir sıfat → nicht." },
+    { seviye: "A1", konu: "a1-negation", konuAdi: "nicht & kein", soru: "Ich verstehe das ___.", secenekler: ["nicht", "kein", "keine", "keines"], dogru: 0, aciklama: "Fiil olumsuz yapılıyor → nicht, cümlenin sonunda." },
+    { seviye: "A1", konu: "a1-negation", konuAdi: "nicht & kein", soru: "\"Ich habe ein Auto.\" cümlesinin olumsuzu hangisi?", secenekler: ["Ich habe kein Auto.", "Ich habe nicht ein Auto.", "Ich habe nicht Auto.", "Ich habe keine Auto."], dogru: 0, aciklama: "ein → kein. das Auto olduğu için kein." },
+    { seviye: "A1", konu: "a1-negation", konuAdi: "nicht & kein", soru: "Sie wohnt ___ in Zürich.", secenekler: ["nicht", "kein", "keine", "keinen"], dogru: 0, aciklama: "Yer bilgisi olumsuz → nicht, yerin önünde." },
+    { seviye: "A1", konu: "a1-negation", konuAdi: "nicht & kein", soru: "Das ist ___ Katze, das ist ein Hund.", secenekler: ["keine", "kein", "nicht", "keinen"], dogru: 0, aciklama: "eine Katze → keine Katze (die Katze)." },
+
+    // ---------- Akkusativ ----------
+    { seviye: "A1", konu: "a1-akkusativ", konuAdi: "Akkusativ", soru: "Ich sehe ___ Mann.", secenekler: ["den", "der", "die", "das"], dogru: 0, aciklama: "der Mann nesne olunca → den Mann." },
+    { seviye: "A1", konu: "a1-akkusativ", konuAdi: "Akkusativ", soru: "Ich habe ___ Bruder.", secenekler: ["einen", "ein", "eine", "der"], dogru: 0, aciklama: "der Bruder, haben Akkusativ ister → einen Bruder." },
+    { seviye: "A1", konu: "a1-akkusativ", konuAdi: "Akkusativ", soru: "Ich kaufe ___ Tasche.", secenekler: ["eine", "einen", "ein", "der"], dogru: 0, aciklama: "die Tasche → Akkusativ'de değişmez: eine Tasche." },
+    { seviye: "A1", konu: "a1-akkusativ", konuAdi: "Akkusativ", soru: "Wir trinken ___ Wasser.", secenekler: ["das", "den", "der", "die"], dogru: 0, aciklama: "das Wasser → Akkusativ'de değişmez." },
+    { seviye: "A1", konu: "a1-akkusativ", konuAdi: "Akkusativ", soru: "Ich liebe ___. (du)", secenekler: ["dich", "du", "ihn", "euch"], dogru: 0, aciklama: "du → Akkusativ'de dich: Ich liebe dich." },
+    { seviye: "A1", konu: "a1-akkusativ", konuAdi: "Akkusativ", soru: "Kennst du ___? (er)", secenekler: ["ihn", "er", "es", "den"], dogru: 0, aciklama: "er → Akkusativ'de ihn." },
+    { seviye: "A1", konu: "a1-akkusativ", konuAdi: "Akkusativ", soru: "Hier gibt es ___ Park.", secenekler: ["einen", "ein", "eine", "der"], dogru: 0, aciklama: "es gibt her zaman Akkusativ ister. der Park → einen Park." },
+    { seviye: "A1", konu: "a1-akkusativ", konuAdi: "Akkusativ", soru: "Akkusativ'de hangi artikel değişir?", secenekler: ["Sadece der (→ den)", "Sadece die", "Hepsi değişir", "Hiçbiri değişmez"], dogru: 0, aciklama: "Sadece eril (der) grup değişir: der → den, ein → einen, kein → keinen." },
+    { seviye: "A1", konu: "a1-akkusativ", konuAdi: "Akkusativ", soru: "Ich brauche ___ Computer.", secenekler: ["einen", "ein", "eine", "der"], dogru: 0, aciklama: "der Computer, brauchen Akkusativ ister → einen Computer." },
+    { seviye: "A1", konu: "a1-akkusativ", konuAdi: "Akkusativ", soru: "Ich habe ___ Hunger.", secenekler: ["keinen", "kein", "keine", "nicht"], dogru: 0, aciklama: "der Hunger → Akkusativ'de keinen Hunger." },
+
+    // ---------- Düzensiz fiiller ----------
+    { seviye: "A1", konu: "a1-unregelmaessige-verben", konuAdi: "Düzensiz fiiller (fahren, essen, sehen...)", soru: "Du ___ nach Zürich. (fahren)", secenekler: ["fährst", "fahrst", "fährt", "fahre"], dogru: 0, aciklama: "fahren: a → ä. du fährst." },
+    { seviye: "A1", konu: "a1-unregelmaessige-verben", konuAdi: "Düzensiz fiiller (fahren, essen, sehen...)", soru: "Er ___ gern Pizza. (essen)", secenekler: ["isst", "esst", "essst", "essen"], dogru: 0, aciklama: "essen: e → i. er isst." },
+    { seviye: "A1", konu: "a1-unregelmaessige-verben", konuAdi: "Düzensiz fiiller (fahren, essen, sehen...)", soru: "___ du Deutsch? (sprechen)", secenekler: ["Sprichst", "Sprechst", "Spricht", "Sprechen"], dogru: 0, aciklama: "sprechen: e → i. du sprichst." },
+    { seviye: "A1", konu: "a1-unregelmaessige-verben", konuAdi: "Düzensiz fiiller (fahren, essen, sehen...)", soru: "Sie ___ ein Buch. (lesen)", secenekler: ["liest", "lest", "lesst", "lesen"], dogru: 0, aciklama: "lesen: e → ie. sie liest." },
+    { seviye: "A1", konu: "a1-unregelmaessige-verben", konuAdi: "Düzensiz fiiller (fahren, essen, sehen...)", soru: "Ich ___ nach Hause. (fahren)", secenekler: ["fahre", "fähre", "fährst", "fährt"], dogru: 0, aciklama: "ich hiçbir zaman değişmez: ich fahre." },
+    { seviye: "A1", konu: "a1-unregelmaessige-verben", konuAdi: "Düzensiz fiiller (fahren, essen, sehen...)", soru: "Er ___ den Film. (sehen)", secenekler: ["sieht", "seht", "sehst", "siehst"], dogru: 0, aciklama: "sehen: e → ie. er sieht." },
+    { seviye: "A1", konu: "a1-unregelmaessige-verben", konuAdi: "Düzensiz fiiller (fahren, essen, sehen...)", soru: "Du ___ mir. (helfen)", secenekler: ["hilfst", "helfst", "hilft", "helfe"], dogru: 0, aciklama: "helfen: e → i. du hilfst." },
+    { seviye: "A1", konu: "a1-unregelmaessige-verben", konuAdi: "Düzensiz fiiller (fahren, essen, sehen...)", soru: "Er ___ den Bus. (nehmen)", secenekler: ["nimmt", "nehmt", "nimmst", "nehme"], dogru: 0, aciklama: "nehmen özel: du nimmst, er nimmt." },
+    { seviye: "A1", konu: "a1-unregelmaessige-verben", konuAdi: "Düzensiz fiiller (fahren, essen, sehen...)", soru: "Ich ___ es nicht. (wissen)", secenekler: ["weiß", "wisse", "weißt", "wissen"], dogru: 0, aciklama: "wissen özel: ich weiß, du weißt, er weiß." },
+    { seviye: "A1", konu: "a1-unregelmaessige-verben", konuAdi: "Düzensiz fiiller (fahren, essen, sehen...)", soru: "Düzensiz fiillerde ünlü hangi kişilerde değişir?", secenekler: ["Sadece du ve er/sie/es", "Bütün kişilerde", "Sadece ich", "Sadece wir ve sie"], dogru: 0, aciklama: "Değişiklik sadece du ve er/sie/es'te olur." },
+
+    // ---------- Modalverben ----------
+    { seviye: "A1", konu: "a1-modalverben", konuAdi: "Modalverben (können, müssen, wollen...)", soru: "Ich ___ gut kochen. (können)", secenekler: ["kann", "kanne", "kannst", "können"], dogru: 0, aciklama: "Modal fiillerde ich'e ek gelmez: ich kann." },
+    { seviye: "A1", konu: "a1-modalverben", konuAdi: "Modalverben (können, müssen, wollen...)", soru: "Du ___ Deutsch lernen. (müssen)", secenekler: ["musst", "muss", "müsst", "müssen"], dogru: 0, aciklama: "du musst." },
+    { seviye: "A1", konu: "a1-modalverben", konuAdi: "Modalverben (können, müssen, wollen...)", soru: "Er ___ nach Hause gehen. (wollen)", secenekler: ["will", "wollt", "willst", "wolle"], dogru: 0, aciklama: "er/sie/es ich ile aynı: er will." },
+    { seviye: "A1", konu: "a1-modalverben", konuAdi: "Modalverben (können, müssen, wollen...)", soru: "Ich ___ einen Kaffee, bitte. (kibar istek)", secenekler: ["möchte", "will", "muss", "kann"], dogru: 0, aciklama: "Kibar istekte möchten: Ich möchte einen Kaffee." },
+    { seviye: "A1", konu: "a1-modalverben", konuAdi: "Modalverben (können, müssen, wollen...)", soru: "Hangi cümle doğru?", secenekler: ["Ich kann gut Deutsch sprechen.", "Ich kann gut Deutsch spreche.", "Ich kann sprechen gut Deutsch.", "Ich spreche kann gut Deutsch."], dogru: 0, aciklama: "Modal 2. sırada, asıl fiil mastar hâlinde en sonda." },
+    { seviye: "A1", konu: "a1-modalverben", konuAdi: "Modalverben (können, müssen, wollen...)", soru: "Hier ___ man nicht rauchen. (izin yok)", secenekler: ["darf", "muss", "will", "möchte"], dogru: 0, aciklama: "dürfen = izinli olmak. darf nicht = yasak." },
+    { seviye: "A1", konu: "a1-modalverben", konuAdi: "Modalverben (können, müssen, wollen...)", soru: "Wir ___ zusammen wohnen. (wollen)", secenekler: ["wollen", "will", "wollt", "willst"], dogru: 0, aciklama: "wir her zaman mastarla aynı: wollen." },
+    { seviye: "A1", konu: "a1-modalverben", konuAdi: "Modalverben (können, müssen, wollen...)", soru: "\"Ich will\" ne demek?", secenekler: ["İstiyorum", "Yapacağım (gelecek)", "Yapabilirim", "Yapmalıyım"], dogru: 0, aciklama: "Ich will = istiyorum. İngilizcedeki \"I will\" ile karıştırma." },
+    { seviye: "A1", konu: "a1-modalverben", konuAdi: "Modalverben (können, müssen, wollen...)", soru: "___ du mir helfen? (können)", secenekler: ["Kannst", "Kann", "Könnst", "Können"], dogru: 0, aciklama: "du kannst. Soru olduğu için fiil başta." },
+    { seviye: "A1", konu: "a1-modalverben", konuAdi: "Modalverben (können, müssen, wollen...)", soru: "Der Arzt sagt, ich ___ mehr schlafen.", secenekler: ["soll", "will", "darf", "möchte"], dogru: 0, aciklama: "Başka biri söylüyor → sollen: ich soll." },
+
+    // ---------- Trennbare Verben ----------
+    { seviye: "A1", konu: "a1-trennbare-verben", konuAdi: "Trennbare Verben (aufstehen, anrufen...)", soru: "Hangi cümle doğru? (aufstehen)", secenekler: ["Ich stehe um 7 Uhr auf.", "Ich aufstehe um 7 Uhr.", "Ich stehe auf um 7 Uhr.", "Ich um 7 Uhr aufstehe."], dogru: 0, aciklama: "Fiil 2. sırada, önek (auf) en sonda." },
+    { seviye: "A1", konu: "a1-trennbare-verben", konuAdi: "Trennbare Verben (aufstehen, anrufen...)", soru: "Hangi cümle doğru? (anrufen)", secenekler: ["Ich rufe dich morgen an.", "Ich anrufe dich morgen.", "Ich rufe an dich morgen.", "Ich rufe dich an morgen."], dogru: 0, aciklama: "Önek diğer her şeyden sonra, en sona gelir." },
+    { seviye: "A1", konu: "a1-trennbare-verben", konuAdi: "Trennbare Verben (aufstehen, anrufen...)", soru: "Hangi cümle doğru? (einkaufen)", secenekler: ["Wir kaufen heute ein.", "Wir einkaufen heute.", "Wir kaufen ein heute.", "Wir heute einkaufen."], dogru: 0, aciklama: "kaufen 2. sırada, ein en sonda." },
+    { seviye: "A1", konu: "a1-trennbare-verben", konuAdi: "Trennbare Verben (aufstehen, anrufen...)", soru: "Hangi soru doğru? (mitkommen)", secenekler: ["Kommst du mit?", "Mitkommst du?", "Kommst mit du?", "Du mitkommst?"], dogru: 0, aciklama: "Soruda fiil başta, önek yine en sonda." },
+    { seviye: "A1", konu: "a1-trennbare-verben", konuAdi: "Trennbare Verben (aufstehen, anrufen...)", soru: "Modal fiille hangisi doğru?", secenekler: ["Ich muss früh aufstehen.", "Ich muss früh stehe auf.", "Ich muss auf früh stehen.", "Ich muss stehen früh auf."], dogru: 0, aciklama: "Modal fiil varsa ayrılabilen fiil ayrılmaz, bütün hâlde sona gider." },
+    { seviye: "A1", konu: "a1-trennbare-verben", konuAdi: "Trennbare Verben (aufstehen, anrufen...)", soru: "Hangi cümle doğru? (fernsehen)", secenekler: ["Er sieht jeden Abend fern.", "Er fernsieht jeden Abend.", "Er sieht fern jeden Abend.", "Er seht jeden Abend fern."], dogru: 0, aciklama: "sehen düzensiz (er sieht), fern en sonda." },
+    { seviye: "A1", konu: "a1-trennbare-verben", konuAdi: "Trennbare Verben (aufstehen, anrufen...)", soru: "Hangi fiil AYRILMAZ?", secenekler: ["besuchen", "anrufen", "aufstehen", "einkaufen"], dogru: 0, aciklama: "be- öneki hiç ayrılmaz." },
+    { seviye: "A1", konu: "a1-trennbare-verben", konuAdi: "Trennbare Verben (aufstehen, anrufen...)", soru: "Hangi cümle doğru? (besuchen)", secenekler: ["Ich besuche dich im Januar.", "Ich suche dich im Januar be.", "Ich be suche dich im Januar.", "Ich dich besuche im Januar."], dogru: 0, aciklama: "besuchen ayrılmaz, normal fiil gibi 2. sırada durur." },
+    { seviye: "A1", konu: "a1-trennbare-verben", konuAdi: "Trennbare Verben (aufstehen, anrufen...)", soru: "Ayrılabilen fiillerde vurgu nerededir?", secenekler: ["Önekte (ANrufen)", "Kökte (anRUfen)", "Son hecede", "Vurgu yoktur"], dogru: 0, aciklama: "Ayrılabilen fiillerde vurgu hep önekte." },
+    { seviye: "A1", konu: "a1-trennbare-verben", konuAdi: "Trennbare Verben (aufstehen, anrufen...)", soru: "Hangi cümle doğru? (aufräumen)", secenekler: ["Ich räume mein Zimmer auf.", "Ich aufräume mein Zimmer.", "Ich räume auf mein Zimmer.", "Ich räume mein auf Zimmer."], dogru: 0, aciklama: "räume 2. sırada, auf en sonda." }
+
+);

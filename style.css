@@ -637,3 +637,13 @@ footer a {
   color: #c2185b;
   margin-top: 16px;
 }
+
+.seviye-A1 {
+  background: #c2185b;
+  color: #fff;
+}
+
+.seviye-A2 {
+  background: #e07b39;
+  color: #fff;
+}
